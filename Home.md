@@ -1,4 +1,9 @@
 
+![Screenshot (26)](https://github.com/JanetIfeoma/scissors-url/assets/108590608/21a4547f-765e-4001-998a-bfb77e455556)
+
+_When a user named Tamina has logged in, this is what the home page looks like_
+***
+
 
 # **Scissors URL Shortener Documentation**
 
